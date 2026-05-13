@@ -18,9 +18,4 @@ A simple AI chatbot built using:
 - Streamlit
 - Ollama
 
-## Installation
 
-Clone the repository:
-
-```bash
-git clone <your-repo-link>
