@@ -3,14 +3,6 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_community.llms import Ollama
 import streamlit as st
 import os 
-from dotenv import load_dotenv
-
-load_dotenv()
-
-#langsmith
-os.environ["LANGCHAIN_TRACKING_V2"]= 'true'
-os.environ["LANGCHAIN_API_KEY"]= os.getenv("LANGCHAIN_API_KEY")
-
 
 #prompt template 
 
@@ -21,7 +13,7 @@ prompt = ChatPromptTemplate.from_messages(
     ]
 )
 
-st.title("Langchain chatbot with OPENAI API")
+st.title("Langchain chatbot with OLLAMA")
 input_text = st.text_input("Search the topic u want")
 
 #calling Ollama LLMS
